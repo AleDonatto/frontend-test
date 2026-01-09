@@ -1,0 +1,94 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #ffffff;
+  --foreground: #ffffff;
+  --red: #f94f4f;
+  --blackbg: #191921;
+  --white: #ffffff;
+  --black: #000000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ededed;
+    --foreground: #ededed;
+  }
+}
+
+.font-commissioner {
+  font-family: var(--font-commissioner);
+}
+
+.text-link-navbar {
+  font-size: clamp(14px, 1.2vw, 16pt);
+  font-weight: 400;
+  line-height: clamp(20px, 2vw, 32px);
+}
+
+.text-title-hero {
+  font-size: clamp(32px, 6vw, 80pt);
+  line-height: clamp(40px, 7vw, 88px);
+  font-weight: 700;
+}
+
+.text-description-hero {
+  font-size: clamp(14px, 1.6vw, 16pt);
+  line-height: clamp(24px, 3vw, 40px);
+  font-weight: 400;
+}
+
+.text-title-cardDesing {
+  font-size: clamp(28px, 5vw, 60pt);
+  line-height: clamp(32px, 5vw, 60px);
+  font-weight: 700;
+}
+
+.text-description-cardDesing {
+  font-size: clamp(14px, 1.6vw, 16pt);
+  line-height: clamp(22px, 2.5vw, 32px);
+  font-weight: 400;
+}
+
+.text-normal {
+  font-size: clamp(15px, 1.6vw, 18pt);
+  line-height: clamp(24px, 3vw, 32px);
+  font-weight: 400;
+}
+
+.text-title {
+  font-size: clamp(16px, 1.8vw, 20pt);
+  line-height: clamp(24px, 2.5vw, 32px);
+  font-weight: 600;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.midfooter {
+}
+
+@media (max-width: 1024px) {
+  .midfooter {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .bg-hero {
+    background-color: white !important;
+  }
+
+  .midslide {
+    display: none;
+  }
+}
